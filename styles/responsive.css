@@ -1,0 +1,39 @@
+/* styles/responsive.css - dodatkowe reguły responsywne */
+
+/* Base mobile adjustments */
+@media (max-width:480px){
+  .container{width:94%}
+  .hero{padding:40px 0}
+  .hero-text h1{font-size:1.6rem}
+  .hero-frame img{height:260px}
+  .brand{font-size:1rem}
+  .header-inner{padding:12px 0}
+  .section-header h2{font-size:1.2rem}
+}
+
+/* Small tablets */
+@media (min-width:481px) and (max-width:768px){
+  .container{width:92%}
+  .hero-frame img{height:360px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{gap:28px}
+  .about-photo img{height:260px}
+}
+
+/* Medium screens */
+@media (min-width:769px) and (max-width:1000px){
+  .container{width:90%}
+  .hero-frame img{height:420px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Desktop tweaks */
+@media (min-width:1001px){
+  .container{width:88%}
+}
+
+/* Mobile nav handling (simple) */
+@media (max-width:800px){
+  .nav{display:none}
+  .hamburger{display:block}
+}
