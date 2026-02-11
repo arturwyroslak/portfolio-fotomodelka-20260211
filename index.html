@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio — Fotomodelka</title>
+  <meta name="description" content="Profesjonalne portfolio fotomodelki — sesje, lookbooki, kontakt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Imię Nazwisko</a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <ul>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#about">O mnie</a></li>
+          <li><a href="#services">Usługi</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Otwórz menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-inner container">
+        <div class="hero-text">
+          <h1 class="reveal">Fotomodelka • Portfolio</h1>
+          <p class="reveal delay">Naturalne sesje — lookbooki — moda — beauty</p>
+          <a class="btn reveal delay-more" href="#portfolio">Zobacz portfolio</a>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame" aria-hidden="true">
+            <img src="images/photo1.jpg" alt="Zdjęcie modelki"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+      <header class="section-header">
+        <h2>Portfolio</h2>
+        <p class="sub">Wybrane sesje</p>
+      </header>
+      <div class="grid">
+        <article class="card reveal">
+          <a href="#" class="card-link" data-photo="images/photo1.jpg">
+            <img src="images/photo1.jpg" alt="Sesja 1"/>
+            <div class="card-overlay">
+              <h3>Sesja 1</h3>
+            </div>
+          </a>
+        </article>
+        <article class="card reveal delay">
+          <a href="#" class="card-link" data-photo="images/photo2.jpg">
+            <img src="images/photo2.jpg" alt="Sesja 2"/>
+            <div class="card-overlay"><h3>Sesja 2</h3></div>
+          </a>
+        </article>
+        <article class="card reveal delay-more">
+          <a href="#" class="card-link" data-photo="images/photo3.jpg">
+            <img src="images/photo3.jpg" alt="Sesja 3"/>
+            <div class="card-overlay"><h3>Sesja 3</h3></div>
+          </a>
+        </article>
+        <article class="card reveal">
+          <a href="#" class="card-link" data-photo="images/photo4.jpg">
+            <img src="images/photo4.jpg" alt="Sesja 4"/>
+            <div class="card-overlay"><h3>Sesja 4</h3></div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <header class="section-header"><h2>O mnie</h2></header>
+      <div class="about-inner">
+        <div class="about-photo reveal">
+          <img src="images/photo5.jpg" alt="Portret"/>
+        </div>
+        <div class="about-text reveal delay">
+          <p>Jestem fotomodelką specjalizującą się w sesjach mody i beauty. Mam doświadczenie we współpracy z fotografami, stylistami oraz markami modowymi. Chętnie podejmuję się projektów editorialowych, lookbooków oraz kampanii komercyjnych.</p>
+          <ul class="skills">
+            <li>Moda & lookbook</li>
+            <li>Beauty</li>
+            <li>Editorial</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services container">
+      <header class="section-header"><h2>Usługi</h2></header>
+      <div class="services-grid">
+        <div class="service reveal">
+          <h3>Sesje studyjne</h3>
+          <p>Pełne wsparcie przy sesjach studyjnych: pózowanie, ekspresja, praca z zespołem.</p>
+        </div>
+        <div class="service reveal delay">
+          <h3>Lookbook</h3>
+          <p>Profesjonalne sesje lookbook dla marek modowych.</p>
+        </div>
+        <div class="service reveal delay-more">
+          <h3>Kampanie</h3>
+          <p>Udział w kampaniach reklamowych i komercyjnych.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <header class="section-header"><h2>Kontakt</h2></header>
+      <form class="contact-form" action="#" method="post" onsubmit="return false;" aria-label="Formularz kontaktowy">
+        <div class="field"><label for="name">Imię</label><input id="name" name="name" type="text" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+        <div class="field"><label for="message">Wiadomość</label><textarea id="message" name="message" rows="4" required></textarea></div>
+        <button class="btn" type="submit">Wyślij</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Imię Nazwisko — Fotomodelka</p>
+      <p class="socials">Instagram • TikTok • Email</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Zamknij">✕</button>
+    <img class="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
